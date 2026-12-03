@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 260" role="img" aria-labelledby="title desc">
+<title id="title">Shri Durga Prasad Sarraf Mahavidyalaya emblem</title>
+<desc id="desc">A gold rising sun behind an open book, framed by green laurel branches and a navy ribbon.</desc>
+<defs>
+ <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f6d98e"/><stop offset="1" stop-color="#b9822e"/></linearGradient>
+ <linearGradient id="navy" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#234b70"/><stop offset="1" stop-color="#102b49"/></linearGradient>
+</defs>
+<circle cx="120" cy="104" r="66" fill="none" stroke="url(#gold)" stroke-width="5"/>
+<path d="M120 24v-15M83 35 73 19M157 35l10-16M58 67 41 59M182 67l17-8M52 111H31M188 111h21" stroke="#c69a4e" stroke-width="5" stroke-linecap="round"/>
+<path d="M66 119a54 54 0 0 1 108 0" fill="#f2bd55"/>
+<path d="M120 47 128 75 150 56 141 84 171 83 147 101 169 119 139 117 137 145 120 122 103 145 101 117 71 119 93 101 69 83 99 84 90 56 112 75Z" fill="#f5d78c" opacity=".92"/>
+<path d="M52 142q34-20 68 2v57q-34-22-68-2z" fill="#fffdf7" stroke="#183b60" stroke-width="5"/>
+<path d="M188 142q-34-20-68 2v57q34-22 68-2z" fill="#fffdf7" stroke="#183b60" stroke-width="5"/>
+<path d="M120 144v57M62 154q22-8 48 5M62 170q22-8 48 5M178 154q-22-8-48 5M178 170q-22-8-48 5" fill="none" stroke="#416b8d" stroke-width="3"/>
+<path d="M38 205q-18-29-13-64M202 205q18-29 13-64" fill="none" stroke="#547b4d" stroke-width="5" stroke-linecap="round"/>
+<path d="M31 188q-17-4-18-20 17 0 18 20ZM28 164q-16-8-12-23 16 5 12 23ZM209 188q17-4 18-20-17 0-18 20ZM212 164q16-8 12-23-16 5-12 23Z" fill="#6d965c"/>
+<path d="M35 214 120 229 205 214 193 247 120 258 47 247Z" fill="url(#navy)" stroke="url(#gold)" stroke-width="3"/>
+<text x="120" y="240" text-anchor="middle" font-family="Georgia,serif" font-size="13" font-weight="bold" fill="#fff5d9">विद्या ददाति विनयम्</text>
+</svg>
